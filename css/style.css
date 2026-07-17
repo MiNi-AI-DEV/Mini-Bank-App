@@ -1,0 +1,126 @@
+/* Whole Page */
+body{
+    margin:0;
+    padding:0;
+    background:#e6f2ff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* White Box */
+.container{
+
+    width:450px;
+
+    margin:60px auto;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0px 0px 15px gray;
+
+    text-align:center;
+
+}
+
+/* Heading */
+
+h1{
+
+    color:#003366;
+
+    font-size:40px;
+
+    margin-bottom:5px;
+
+}
+
+h2{
+
+    color:gray;
+
+    margin-bottom:30px;
+
+}
+
+/* Buttons */
+
+button{
+
+    width:300px;
+
+    padding:15px;
+
+    margin:10px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0066cc;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+/* Mouse Hover */
+
+button:hover{
+
+    background:#009933;
+
+}
+input{
+
+width:280px;
+
+padding:12px;
+
+font-size:18px;
+
+border-radius:8px;
+
+border:1px solid gray;
+
+margin-bottom:15px;
+
+}
+label{
+
+display:block;
+
+font-size:18px;
+
+font-weight:bold;
+
+margin-top:10px;
+
+color:#003366;
+
+}
+
+input{
+
+width:90%;
+
+padding:12px;
+
+font-size:18px;
+
+border-radius:8px;
+
+border:1px solid gray;
+
+margin-top:10px;
+
+margin-bottom:15px;
+
+box-sizing:border-box;
+
+}
